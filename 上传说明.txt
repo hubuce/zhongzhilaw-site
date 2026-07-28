@@ -1,0 +1,30 @@
+中治法律咨询网站｜GitHub Pages上传说明
+
+一、上传文件
+1. 打开：https://github.com/hubuce/zhongzhilaw-site
+2. 点击“uploading an existing file”（如果看不到，先点击“Add file”→“Upload files”）。
+3. 解压本压缩包。
+4. 将解压后 github-pages-upload 文件夹内的全部文件拖入上传区域。
+   注意：上传的是文件夹“里面的文件”，不要把外层文件夹整体再套一层。
+5. 页面下方点击绿色按钮“Commit changes”。
+
+二、开启 GitHub Pages
+1. 在仓库顶部点击“Settings”。
+2. 左侧点击“Pages”。
+3. 在“Build and deployment”下：
+   Source 选择“Deploy from a branch”；
+   Branch 选择“main”；
+   Folder 选择“/(root)”。
+4. 点击“Save”。
+
+三、域名解析
+GitHub Pages启用成功后，请把成功页面截图发给我。
+在我确认之前，暂时不要删除现有的域名解析记录，以免网站中断。
+
+压缩包内文件说明：
+- index.html：网站主页
+- styles.css：页面样式
+- hero-boardroom.png：首页图片
+- favicon.svg：浏览器图标
+- CNAME：自定义域名配置
+- .nojekyll：GitHub Pages静态发布配置
